@@ -93,7 +93,16 @@ class DeliveryOrderManager:
         print("Thêm đơn hàng thành công")
     
     def show_all(self):
-        pass
+        print(f"{'Mã đơn giao hàng':<20} | "
+              f"{'Tên khách hàng':<20} | "
+              f"{'Địa chỉ giao hàng':<20} | "
+              f"{'Khoảng cách giao hàng':<20} | "
+              f"{'Đơn giá/km':<15} | "
+              f"{'Khối lượng kiện hàng':<20} | "
+              f"{'Phụ phí':<20} | "
+              f"{'Tổng phí giao hàng':<20} | "
+              f"{'Mã đơn giao hàng':<20} | "
+              )
     
     def update_order():
         pass
@@ -142,7 +151,8 @@ while True:
             
             case 2:
                 print("Chức năng 2")
-                DeliveryOrderManager.add_order
+                new_order = DeliveryOrderManager
+                print(new_order.add_order)
 
             case 3:
                 if not (check_list_dilyvery(list_dilyvery)):
